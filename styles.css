@@ -1,0 +1,172 @@
+body{
+    background-image:url("./images/background.jpg");
+    padding-left: 2%;
+    padding-right: 2%;
+}
+
+.menu{
+    border: grey thin solid;
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+[type="button"]{
+    background-color:white;
+    border: none;
+}
+#open_site,.bottom-blocks [type="button"]{
+    background-color: rgba(255, 224, 100, 0.807);
+    border-radius: 5px;
+    border-color: rgba(255, 224, 100, 0.807);
+}
+.bottom-blocks [type="button"]{
+  margin-top: 1%;
+}
+.float-right{
+    float: right;
+}
+
+.fotoset {
+  width: 100%;
+  height: 40vh;
+  overflow: hidden; 
+}
+
+img{
+    height: 100%;
+    width: 100%;
+}
+
+.foto-right {
+  float: right;
+  width: 35%;
+  height: 100%;
+}
+
+.foto-right div {
+  width: 100%;
+  height: 33%; 
+  overflow: hidden;
+}
+
+.foto-left{
+  float: left;
+  width: 65%;
+  height: 100%;
+}
+
+.top-img {
+  width: 100%;
+  height: 50%;
+  overflow: hidden;
+}
+
+.bottom-images{
+  width: 100%;
+  height: 50%;
+  overflow: hidden;
+}
+
+div.half{
+  float: left;
+  width: 50%;
+  height: 100%;
+  overflow: hidden;
+}
+h3{
+  text-align: center;
+}
+p{
+  text-align: justify;
+}
+hr{
+  width:100%;
+  color:#b88b54;
+}
+
+span.footer
+{
+  font-size: small;
+}
+span{
+  font-size: medium;
+  font-style: italic;
+  text-align: left;
+}
+.main-content{
+    height: 50%;
+    width: 100%;
+    overflow: hidden;
+}
+.horiz-content{
+    margin-top: 3%;
+    margin-right: 4%;
+    margin-left: 4%;
+    height: 20%;
+    width: 92%;
+    box-sizing: border-box;
+    overflow: hidden;
+    text-align: center;
+}
+.horiz-content div{
+    height: 100%;
+    width: 10%;
+    display: inline-block;
+    vertical-align: top;
+}
+.no-right-content{
+    margin-right: 7%;
+}
+.bottom-blocks{
+  margin-top: 3%;
+  margin-right: 4%;
+  margin-left: 4%;
+  height: 80%;
+  width: 92%;
+}
+.bottom-blocks div{
+  display: inline-block;
+  vertical-align: top;
+  text-align: center;
+}
+.vertical-content{
+    width: 10%;
+    height: 100%;
+    overflow: hidden;
+    box-sizing: border-box;
+    
+}
+.vertical-content div{
+  height: 30%;
+  width: 100%;
+}
+div.center-content{
+  width: 75%;
+  height: 100%;
+  margin: 0 2%;
+  text-align: center; 
+}
+.center-content div{
+  overflow: hidden;
+  display: inline-block;
+  vertical-align: top;
+  border: 1px solid black;
+  border-radius: 3%;
+  padding: 1%;
+  text-align: left;
+}
+.left-content,.right-content{ 
+  width: 45%;
+  height: 100%;
+}
+.left-content div,.right-content div{
+  width: 100%;
+  height: 30%;
+  padding: 0;
+}
+.horiz-content img, .bottom-blocks img{
+  border: 2px solid black;
+}
+.center-content img{
+  border-radius: 1%;
+}
